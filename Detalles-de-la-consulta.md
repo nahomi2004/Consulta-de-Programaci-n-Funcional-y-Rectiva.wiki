@@ -8,7 +8,7 @@
 
 
 `scala> def integracion(f: Double => Double, a: Double, b: Double): Double = {
-     |   (b-a)*((f(a) + 4 * f((a+b)/2) + f(b))/6)`
+     |   (b-a)*((f(a) + 4 * f((a+b)/2) + f(b))/6)
      | }
 def integracion(f: Double => Double, a: Double, b: Double): Double
 	
