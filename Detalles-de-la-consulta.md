@@ -1,7 +1,10 @@
 
 ### PARTE I
 
-CREAR FÓRMULA Y APLICARLA
+# CREAR FÓRMULA Y APLICARLA
+
+
+***
 
 --------------------------------
 | (b-a)*((ƒ(a)+4*ƒ(û)+ƒ(b))/6) |
