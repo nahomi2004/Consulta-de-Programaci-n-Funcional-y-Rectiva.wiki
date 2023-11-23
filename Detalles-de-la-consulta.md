@@ -10,12 +10,15 @@
 `scala> def integracion(f: Double => Double, a: Double, b: Double): Double = {
      |   (b-a)*((f(a) + 4 * f((a+b)/2) + f(b))/6)
      | }
+
 def integracion(f: Double => Double, a: Double, b: Double): Double
 	
 scala> val f = (x: Double) => -(x * x) + 8 * x - 12
+
 val f: Double => Double = $Lambda066/0x0000000100739840@26aee0a6
 
 scala> integracion(f, 3, 5)
+
 val res0: Double = 7.333333333333333`
 
 
