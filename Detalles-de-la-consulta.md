@@ -6,7 +6,7 @@
 
 (b-a)*((ƒ(a)+4*ƒ(û)+ƒ(b))/6)
 
-```
+```scala
 scala> def integracion(f: Double => Double, a: Double, b: Double): Double = {
      |   (b-a)*((f(a) + 4 * f((a+b)/2) + f(b))/6)
      | }
